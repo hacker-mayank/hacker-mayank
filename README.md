@@ -6,16 +6,16 @@
   Building projects, learning new technologies, and turning ideas into code.
 </p>
 
-<p align="center" style="margin-right: 10px;">
-  <a href="https://github.com/mtech-codes">
-    <img src="https://img.shields.io/badge/GitHub-mtech--codes-181717?style=for-the-badge&logo=github&logoColor=white">
+<p align="center">
+  <a href="https://github.com/mayank-techs">
+    <img src="https://img.shields.io/badge/GitHub-mayank--techs-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
     
-  <a href="https://www.youtube.com/@mtech-codes">
-        <img src="https://img.shields.io/badge/YouTube-MTECH%20CODES-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  <a href="https://www.youtube.com/@mayank-techs">
+        <img src="https://img.shields.io/badge/YouTube-MAYANK%20TECHS-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
   <a href="https://www.facebook.com/profile.php?id=61592254162152">
-    <img src="https://img.shields.io/badge/Facebook-mtech--codes-181717?style=for-the-badge&logo=facebook&logoColor=white">
+    <img src="https://img.shields.io/badge/Facebook-mayank--techs-181717?style=for-the-badge&logo=facebook&logoColor=white">
 </a>
 </p>
 
@@ -128,11 +128,11 @@ Every project gives me something new to understand.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mtech-codes&show_icons=true&theme=tokyonight&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=mayank-techs&show_icons=true&theme=tokyonight&hide_border=true">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mtech-codes&layout=compact&theme=tokyonight&hide_border=true">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayank-techs&layout=compact&theme=tokyonight&hide_border=true">
 </p>
 
 ---
@@ -140,22 +140,22 @@ Every project gives me something new to understand.
 ## Connect With Me
 
 <p align="center">
-    <a href="https://github.com/mtech-codes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+    <a href="https://github.com/mayank-techs"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
     &nbsp;
-    <a href="https://www.youtube.com/@mtech-codes"><img src="https://img.shields.io/badge/YouTube-181717?style=for-the-badge&logo=youtube&logoColor=white"></a> 
+    <a href="https://www.youtube.com/@mayank-techs"><img src="https://img.shields.io/badge/YouTube-181717?style=for-the-badge&logo=youtube&logoColor=white"></a> 
     &nbsp;
     <a href="https://www.facebook.com/profile.php?id=61592254162152"><img src="https://img.shields.io/badge/Facebook-181717?style=for-the-badge&logo=facebook&logoColor=white"></a>
     &nbsp;
-    <a href="https://x.com/mtech_codes"><img src="https://img.shields.io/badge/Twitter-181717?style=for-the-badge&logo=x&logoColor=white"></a> 
+    <a href="https://x.com/mayank_techs"><img src="https://img.shields.io/badge/Twitter-181717?style=for-the-badge&logo=x&logoColor=white"></a> 
 </p>
 <p align="center">
-    <a href="https://www.instagram.com/mtech_codes"><img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white"></a>
+    <a href="https://www.instagram.com/mayank_techs"><img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white"></a>
     &nbsp;
-    <a href="https://hackerone.com/mtech-codes"><img src="https://img.shields.io/badge/HackerOne-181717?style=for-the-badge&logo=hackerone&logoColor=white"></a>
+    <a href="https://hackerone.com/mayank-techs"><img src="https://img.shields.io/badge/HackerOne-181717?style=for-the-badge&logo=hackerone&logoColor=white"></a>
     &nbsp;
-    <a href="mailto:mtech-codes@proton.me"><img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=protonmail&logoColor=white"></a>
+    <a href="mailto:mayank-techs@proton.me"><img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=protonmail&logoColor=white"></a>
     &nbsp;
-    <a href="mailto:mayank.a09x@gmail.com"><img src="https://img.shields.io/badge/Personal-181717?style=for-the-badge&logo=gmail&logoColor=white"></a>      
+    <a href="mailto:mayank.x1876@gmail.com"><img src="https://img.shields.io/badge/Personal-181717?style=for-the-badge&logo=gmail&logoColor=white"></a>      
 </p>
 
 ---
